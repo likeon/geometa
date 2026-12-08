@@ -2,6 +2,9 @@
 API_INTERNAL_AUTH_REQUIRED = "false"
 DISCORD_CHALLENGE_RECENCY_FILTER_ENABLED = "false"
 
+[tools]
+bun = "1.4"
+
 [deps.bun]
 auto = true
 run = "bun install --frozen-lockfile"
