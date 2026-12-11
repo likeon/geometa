@@ -32,10 +32,7 @@ spec:
       idle_in_transaction_session_timeout: "120000"  # 2 minutes - kills transactions idle for too long
       statement_timeout: "120000"                    # 2 minutes - kills queries running too long
       lock_timeout: "10000"                          # 10 seconds - fails fast when waiting for locks
-  masterServiceAnnotations:
-    tailscale.com/hostname: geometa-postgres
-    tailscale.com/proxy-group: ingress-proxies
-  enableMasterLoadBalancer: true
+  enableMasterLoadBalancer: false
   numberOfInstances: 3
   volume:
     size: "10Gi"

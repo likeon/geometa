@@ -14,3 +14,4 @@ resources:
   - cloudflared-network-policy.yaml
   - rbac.yaml
   - nats
+  - postgres-tailscale.yaml
